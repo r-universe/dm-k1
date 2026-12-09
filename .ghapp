@@ -1,0 +1,10 @@
+{
+  "id": 190686967,
+  "created_at": "2026-12-09T01:31:25.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["dm-k1.r-universe.dev"]
+}
