@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/dm-k1/dm-k1.r-universe.dev
 	branch = HEAD
+[submodule "cached"]
+	path = cached
+	url = https://github.com/dm-k1/cached
 [submodule "dmk"]
 	path = dmk
 	url = https://github.com/dm-k1/dmk
