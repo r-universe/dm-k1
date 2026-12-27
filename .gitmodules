@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/dm-k1/dm-k1.r-universe.dev
 	branch = HEAD
+[submodule "SimScheduler"]
+	path = SimScheduler
+	url = https://github.com/dm-k1/SimScheduler
 [submodule "cached"]
 	path = cached
 	url = https://github.com/dm-k1/cached
